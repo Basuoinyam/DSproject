@@ -1,0 +1,10 @@
+streamlit
+tensorflow-cpu
+huggingface_hub
+reportlab
+matplotlib
+opencv-python-headless
+pandas
+numpy
+pillow
+requests
